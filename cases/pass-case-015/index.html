@@ -10,7 +10,7 @@
       
       
       
-        <link rel="canonical" href="https://24fisher.github.io/geolog-docs/cases/pass-case-015/">
+        <link rel="canonical" href="https://24fisher-dev.github.io/geolog-docs/cases/pass-case-015/">
       
       
       
@@ -378,6 +378,45 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
+        Альтернативные сценарии
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Альтернативные сценарии">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A1. Вторая волна печати
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a2-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A2. Повтор запроса или ошибка PDF
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         Результат
       
     </span>
@@ -404,7 +443,7 @@
 
 <p><a id="pass-case-015"></a></p>
 <h1 id="pass-case-015">PASS-CASE-015. Повторная сезонная догенерация<a class="headerlink" href="#pass-case-015" title="Permanent link">&para;</a></h1>
-<p><strong>Требования:</strong> <a href="../../rule-sections/12-passes/05-01/#pass-req-034">PASS-REQ-034</a>, <a href="../../rule-sections/12-passes/05-01/#pass-req-036">PASS-REQ-036</a>, <a href="../../rule-sections/12-passes/05-02/#pass-req-038">PASS-REQ-038</a>, <a href="../../rule-sections/12-passes/05-02/#pass-req-039">PASS-REQ-039</a>, <a href="../../rule-sections/12-passes/05-02/#pass-req-041">PASS-REQ-041</a></p>
+<p><strong>Требования:</strong> <a href="../../rule-sections/12-passes/02-02/#pass-req-021">PASS-REQ-021</a>, <a href="../../rule-sections/12-passes/05-01/#pass-req-034">PASS-REQ-034</a>, <a href="../../rule-sections/12-passes/05-01/#pass-req-036">PASS-REQ-036</a>, <a href="../../rule-sections/12-passes/05-02/#pass-req-038">PASS-REQ-038</a>, <a href="../../rule-sections/12-passes/05-02/#pass-req-039">PASS-REQ-039</a>, <a href="../../rule-sections/12-passes/05-02/#pass-req-041">PASS-REQ-041</a></p>
 <h4 id="_1">Предусловия<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h4>
 <ul>
 <li>в выбранном сезоне часть eligible участников уже имеет cached artifact;</li>
@@ -419,8 +458,13 @@
 <li>Ответственный запускает batch.</li>
 <li>Job создаёт отсутствующие artifacts и заменяет stale artifacts новыми файлами с актуальной фамилией.</li>
 </ol>
-<h4 id="_3">Результат<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h4>
-<p>Повторная работа в феврале или позднее не требует ручного поиска новых участников и не перегенерирует уже готовые пропуска.</p>
+<h4 id="_3">Альтернативные сценарии<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h4>
+<h5 id="a1">A1. Вторая волна печати<a class="headerlink" href="#a1" title="Permanent link">&para;</a></h5>
+<p>Ответственный явно создаёт новую волну, выбирает новых eligible участников и задаёт новый тираж гостевых/местных категорий. Система фиксирует новую волну и следующие номера; прежняя волна остаётся в истории. Повторное скачивание или печать первой волны сохраняет её номера и состав.</p>
+<h5 id="a2-pdf">A2. Повтор запроса или ошибка PDF<a class="headerlink" href="#a2-pdf" title="Permanent link">&para;</a></h5>
+<p>Повтор запроса того же спуска не создаёт дублей волны и номеров. Если PDF не сформирован успешно, состояние «спущен на печать» не устанавливается; успешно созданные SVG сохраняются. Повтор обработки использует прежние резервирования этого запроса. Одновременные запросы не могут выделить одинаковые номера в одной сезонной категории.</p>
+<h4 id="_4">Результат<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h4>
+<p>Повторная работа в феврале или позднее не требует ручного поиска новых участников и не перегенерирует уже готовые пропуска. Волны, повторная печать и новые тиражи различаются в истории.</p>
 <hr />
 
 

@@ -10,7 +10,7 @@
       
       
       
-        <link rel="canonical" href="https://24fisher.github.io/geolog-docs/cases/cand-case-002/">
+        <link rel="canonical" href="https://24fisher-dev.github.io/geolog-docs/cases/cand-case-002/">
       
       
       
@@ -403,26 +403,23 @@
 
 
 <p><a id="cand-case-002"></a></p>
-<h1 id="cand-case-002">CAND-CASE-002. Приём кандидата в члены клуба после двух лет<a class="headerlink" href="#cand-case-002" title="Permanent link">&para;</a></h1>
-<p><strong>Требования:</strong> <a href="../../rules/02a-candidates/#cand-req-001">CAND-REQ-001</a>, <a href="../../rules/02a-candidates/#cand-req-002">CAND-REQ-002</a>, <a href="../../rules/02a-candidates/#cand-req-003">CAND-REQ-003</a>, <a href="../../rules/02a-candidates/#cand-req-005">CAND-REQ-005</a>, <a href="../../rule-sections/02-participants/01-01/#mem-req-001">MEM-REQ-001</a>, <a href="../../rule-sections/02-participants/01-01/#mem-req-003">MEM-REQ-003</a>, <a href="../../rule-sections/06-governance/02-01/#gov-req-004">GOV-REQ-004</a>, <a href="../../rule-sections/06-governance/04/#gov-req-011">GOV-REQ-011</a></p>
+<h1 id="cand-case-002">CAND-CASE-002. Автоматическое членство после двух успешных кандидатских сезонов<a class="headerlink" href="#cand-case-002" title="Permanent link">&para;</a></h1>
+<p><strong>Требования:</strong> <a href="../../rules/02a-candidates/#cand-req-001">CAND-REQ-001</a>, <a href="../../rules/02a-candidates/#cand-req-002">CAND-REQ-002</a>, <a href="../../rules/02a-candidates/#cand-req-003">CAND-REQ-003</a>, <a href="../../rules/02a-candidates/#cand-req-005">CAND-REQ-005</a>, <a href="../../rule-sections/02-participants/01-01/#mem-req-001">MEM-REQ-001</a>, <a href="../../rule-sections/02-participants/01-01/#mem-req-003">MEM-REQ-003</a>, <a href="../../rule-sections/05-seasons/02/#season-req-009">SEASON-REQ-009</a></p>
 <h4 id="_1">Предусловия<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h4>
 <ul>
 <li>участник имеет статус кандидата;</li>
-<li>с даты начала кандидатского статуса прошло не менее двух лет;</li>
-<li>правление проверило исполнение кандидатом предусмотренных обязательств за кандидатский период.</li>
+<li>за сезоны #1 и #2 сохранены достоверные успешные оценки исполнения обязательств на конец каждого сезона;</li>
+<li>сезон #3 начался.</li>
 </ul>
 <h4 id="_2">Основной сценарий<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Правление рассматривает кандидата после истечения двухлетнего кандидатского срока.</li>
-<li>Устанавливает, что кандидат исполнял предусмотренные для него обязательства.</li>
-<li>Правление принимает отдельное решение о приёме кандидата в члены клуба.</li>
-<li>Система связывает решение правления с участником как основание изменения статуса.</li>
-<li>Статус того же участника изменяется с «Кандидат» на «Член клуба».</li>
-<li>Новая запись физического лица и новая учётная запись не создаются.</li>
-<li>История кандидатского периода, обязательств и решения правления сохраняется.</li>
+<li>При наступлении границы третьего сезона либо при позднем восстановлении сезонного механизма система проверяет сохранённые результаты первых двух сезонов.</li>
+<li>Если оба результата успешны, система идемпотентно переводит <strong>того же участника</strong> в статус «Член клуба» с фактической датой начала сезона #3.</li>
+<li>В истории сохраняются оба результата, дата и причина автоматического перехода, а также прежние данные участника.</li>
+<li>При повторном выполнении операции второй переход и вторая учётная запись не создаются.</li>
 </ol>
 <h4 id="_3">Результат<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h4>
-<p>Кандидат становится членом клуба на основании решения правления после двухлетнего срока и проверки исполнения обязательств.</p>
+<p>Членство наступает автоматически с первого дня третьего сезона без решения правления и без потери истории.</p>
 <hr />
 <hr />
 

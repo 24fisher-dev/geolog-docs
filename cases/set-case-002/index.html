@@ -10,7 +10,7 @@
       
       
       
-        <link rel="canonical" href="https://24fisher.github.io/geolog-docs/cases/set-case-002/">
+        <link rel="canonical" href="https://24fisher-dev.github.io/geolog-docs/cases/set-case-002/">
       
       
       
@@ -441,6 +441,28 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#a5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A5. Изменение объявленной даты окончания периода
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A6. Дата окончания не наследуется следующим сезоном
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -487,7 +509,7 @@
 
 <p><a id="set-case-002"></a></p>
 <h1 id="set-case-002">SET-CASE-002. Изменение сезонного параметра<a class="headerlink" href="#set-case-002" title="Permanent link">&para;</a></h1>
-<p><strong>Требования:</strong> <a href="../../rule-sections/05a-business-settings/01/#set-req-001">SET-REQ-001</a>, <a href="../../rule-sections/05a-business-settings/01/#set-req-003">SET-REQ-003</a>, <a href="../../rule-sections/05a-business-settings/01/#set-req-005">SET-REQ-005</a>, <a href="../../rule-sections/05a-business-settings/02/#set-req-007">SET-REQ-007</a>, <a href="../../rule-sections/05-seasons/01/#season-req-002">SEASON-REQ-002</a></p>
+<p><strong>Требования:</strong> <a href="../../rule-sections/05a-business-settings/01/#set-req-001">SET-REQ-001</a>, <a href="../../rule-sections/05a-business-settings/01/#set-req-003">SET-REQ-003</a>, <a href="../../rule-sections/05a-business-settings/01/#set-req-005">SET-REQ-005</a>, <a href="../../rule-sections/05a-business-settings/02/#set-req-007">SET-REQ-007</a>, <a href="../../rule-sections/05-seasons/01/#season-req-002">SEASON-REQ-002</a>, <a href="../../rule-sections/05-seasons/01/#season-req-004">SEASON-REQ-004</a>, <a href="../../rule-sections/05-seasons/02/#season-req-006">SEASON-REQ-006</a>, <a href="../../rule-sections/05-seasons/03/#season-req-012">SEASON-REQ-012</a>, <a href="../../rule-sections/13-ui/06/#ui-req-031">UI-REQ-031</a></p>
 <h4 id="_1">Участники<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h4>
 <ul>
 <li>орган или роль, компетентные утверждать соответствующий сезонный параметр;</li>
@@ -518,6 +540,10 @@
 <p>Система не позволяет применить изменение сезонного параметра как действующее клубное правило.</p>
 <h5 id="a4">A4. Пользователь не является членом правления<a class="headerlink" href="#a4" title="Permanent link">&para;</a></h5>
 <p>Каталог и история сезонных настроек в административном интерфейсе недоступны, а изменение блокируется сервером независимо от видимости элементов UI.</p>
+<h5 id="a5">A5. Изменение объявленной даты окончания периода<a class="headerlink" href="#a5" title="Permanent link">&para;</a></h5>
+<p>Объявленная дата окончания не редактируется как обычный сезонный параметр. Изменение выполняется отдельным действием правления по <a href="../../rule-sections/05-seasons/01/#season-req-004">SEASON-REQ-004</a> и <a href="../../rule-sections/05-seasons/02/#season-req-006">SEASON-REQ-006</a> в рабочем интерфейсе трудового периода: только пока период <code>Open</code>, с обязательным основанием, историей и аудитом, и не закрывает период. После закрытия изменение отклоняется.</p>
+<h5 id="a6">A6. Дата окончания не наследуется следующим сезоном<a class="headerlink" href="#a6" title="Permanent link">&para;</a></h5>
+<p>При автоматическом создании следующего сезона объявленная дата окончания не копируется. До объявления правлением у периода нет даты окончания, и закрыть период нельзя; остальные сезонные параметры наследуются по <a href="../../rule-sections/05-seasons/02/#season-req-010">SEASON-REQ-010</a>.</p>
 <h4 id="_5">Результат<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h4>
 <p>Сезон имеет собственное зафиксированное значение параметра, изменение не переписывает другие сезоны, история и основание сохранены.</p>
 <h4 id="_6">Аудит<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h4>

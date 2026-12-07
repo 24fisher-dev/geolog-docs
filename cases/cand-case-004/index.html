@@ -10,7 +10,7 @@
       
       
       
-        <link rel="canonical" href="https://24fisher.github.io/geolog-docs/cases/cand-case-004/">
+        <link rel="canonical" href="https://24fisher-dev.github.io/geolog-docs/cases/cand-case-004/">
       
       
       
@@ -389,6 +389,17 @@
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
+        Альтернативный сценарий: существующий новичок
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         Результат
       
     </span>
@@ -415,7 +426,7 @@
 
 <p><a id="cand-case-004"></a></p>
 <h1 id="cand-case-004">CAND-CASE-004. Новый взрослый человек принимается в кандидаты<a class="headerlink" href="#cand-case-004" title="Permanent link">&para;</a></h1>
-<p><strong>Требования:</strong> <a href="../../rule-sections/02a-candidates/01-01/#cand-req-006">CAND-REQ-006</a>, <a href="../../rule-sections/02a-candidates/01-01/#cand-req-007">CAND-REQ-007</a>, <a href="../../rule-sections/02a-candidates/01-01/#cand-req-010">CAND-REQ-010</a>, <a href="../../rule-sections/02a-candidates/01-02/#cand-req-011">CAND-REQ-011</a>, <a href="../../rule-sections/02a-candidates/01-02/#cand-req-012">CAND-REQ-012</a>, <a href="../../rule-sections/02a-candidates/01-02/#cand-req-013">CAND-REQ-013</a>, <a href="../../rule-sections/02a-candidates/01-02/#cand-req-014">CAND-REQ-014</a>, <a href="../../rule-sections/04-registration/01/#reg-req-003">REG-REQ-003</a>, <a href="../../rule-sections/04-registration/04/#reg-req-018">REG-REQ-018</a>, <a href="../../rules/04d-registration-participant-data-confirmation/#reg-req-028">REG-REQ-028</a>, <a href="../../rule-sections/02-participants/01-01/#mem-req-001">MEM-REQ-001</a></p>
+<p><strong>Требования:</strong> <a href="../../rule-sections/02a-candidates/01-01/#cand-req-006">CAND-REQ-006</a>, <a href="../../rule-sections/02a-candidates/01-01/#cand-req-007">CAND-REQ-007</a>, <a href="../../rule-sections/02a-candidates/01-01/#cand-req-010">CAND-REQ-010</a>, <a href="../../rule-sections/02a-candidates/01-02/#cand-req-011">CAND-REQ-011</a>, <a href="../../rule-sections/02a-candidates/01-02/#cand-req-012">CAND-REQ-012</a>, <a href="../../rule-sections/02a-candidates/01-02/#cand-req-013">CAND-REQ-013</a>, <a href="../../rule-sections/02a-candidates/01-02/#cand-req-014">CAND-REQ-014</a>, <a href="../../rule-sections/04-registration/01/#reg-req-003">REG-REQ-003</a>, <a href="../../rule-sections/04-registration/04/#reg-req-018">REG-REQ-018</a>, <a href="../../rules/04d-registration-participant-data-confirmation/#reg-req-028">REG-REQ-028</a>, <a href="../../rule-sections/02-participants/01-01/#mem-req-001">MEM-REQ-001</a>, <a href="../../rule-sections/02-participants/01-01/#mem-req-015">MEM-REQ-015</a>, <a href="../../rules/10b-work-credit-sharing/#work-req-062">WORK-REQ-062</a></p>
 <h4 id="_1">Участники<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h4>
 <ul>
 <li>новый взрослый человек;</li>
@@ -437,13 +448,21 @@
 <li>Член правления рассматривает предложение, поручителей, рекомендации и результат проверки дублей.</li>
 <li>Если найден возможный дубль, член правления явно указывает, тот ли это человек. При совпадении предложение связывается с существующим участником; автоматического объединения нет.</li>
 <li>Член правления принимает кандидата и указывает фактическую дату принятия; по умолчанию предлагается текущая дата.</li>
-<li>С указанной даты человек получает статус «Кандидат», начинается двухлетний кандидатский срок и возникают обязанности кандидата.</li>
+<li>С указанной даты человек получает статус «Кандидат», начинается кандидатский период по клубным сезонам и возникают обязанности кандидата.</li>
 <li>Система сохраняет автора решения и фактическое время его внесения.</li>
 <li>Член правления выпускает персональную одноразовую регистрационную ссылку и может скопировать её для передачи кандидату внешним способом.</li>
 <li>Кандидат открывает ссылку, проверяет неизменяемое ФИО, указывает актуальный телефон и email, подтверждает email, создаёт данные для входа и принимает согласие. Пол в registration flow не вводится. Полная дата рождения вводится только если сведения о рождении отсутствуют полностью; если известен хотя бы год, полная дата не требуется.</li>
 <li>После завершения регистрации кандидату открывается обычный доступ, предусмотренный его статусом.</li>
 </ol>
-<h4 id="_4">Результат<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h4>
+<h4 id="_4">Альтернативный сценарий: существующий новичок<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Новичок имеет запись участника и оформленное заявление на принятие в кандидаты. Два поручительства и решение правления оформляются по основному сценарию; предложение связывается с существующей записью.</li>
+<li>До положительного решения статус, отсутствие обязательной нормы и взносов сохраняются. Неполные поручительства, отзыв или отказ не создают кандидатский стаж.</li>
+<li>При принятии сохраняется идентификатор участника, история и действующая учётная запись. Если учётной записи нет, применяется обычная первичная регистрация; если есть, шаги 10–12 не повторяются.</li>
+<li>В сезонную норму кандидата засчитываются подтверждённые дни того же сезона за вычетом ранее переданных дней. Например, из двух подтверждённых дней один был передан другому участнику: в свою норму засчитывается один день. Исходные физические работы остаются в истории, переноса в другой сезон не возникает.</li>
+<li>Отсутствие оформленного заявления новичка или любого необходимого поручительства блокирует принятие, а не изменяет статус автоматически.</li>
+</ol>
+<h4 id="_5">Результат<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h4>
 <p>Новый человек становится кандидатом только после двух поручительств и положительного решения члена правления; техническая регистрация завершает получение доступа, но не определяет дату начала кандидатского статуса.</p>
 <hr />
 <hr />

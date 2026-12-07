@@ -10,7 +10,7 @@
       
       
       
-        <link rel="canonical" href="https://24fisher.github.io/geolog-docs/cases/pass-case-009/">
+        <link rel="canonical" href="https://24fisher-dev.github.io/geolog-docs/cases/pass-case-009/">
       
       
       
@@ -378,6 +378,45 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
+        Альтернативные сценарии
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Альтернативные сценарии">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A1. Попытка изменить или снять ООУ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A2. ОО или ОУ
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         Результат
       
     </span>
@@ -404,24 +443,29 @@
 
 <p><a id="pass-case-009"></a></p>
 <h1 id="pass-case-009">PASS-CASE-009. Генерация и выдача бессезонного пропуска полностью освобождённому участнику<a class="headerlink" href="#pass-case-009" title="Permanent link">&para;</a></h1>
-<p><strong>Требования:</strong> <a href="../../rule-sections/12-passes/01/#pass-req-002">PASS-REQ-002</a>, <a href="../../rule-sections/12-passes/02-01/#pass-req-004">PASS-REQ-004</a>, <a href="../../rule-sections/12-passes/02-01/#pass-req-005">PASS-REQ-005</a>, <a href="../../rule-sections/12-passes/02-02/#pass-req-020">PASS-REQ-020</a>, <a href="../../rule-sections/12-passes/02-02/#pass-req-021">PASS-REQ-021</a>, <a href="../../rule-sections/12-passes/02-02/#pass-req-022">PASS-REQ-022</a>, <a href="../../rules/12b-permanent-passes/#pass-req-029">PASS-REQ-029</a></p>
+<p><strong>Требования:</strong> <a href="../../rule-sections/12-passes/01/#pass-req-002">PASS-REQ-002</a>, <a href="../../rule-sections/12-passes/02-01/#pass-req-004">PASS-REQ-004</a>, <a href="../../rule-sections/12-passes/02-01/#pass-req-005">PASS-REQ-005</a>, <a href="../../rule-sections/12-passes/02-02/#pass-req-020">PASS-REQ-020</a>, <a href="../../rule-sections/12-passes/02-02/#pass-req-021">PASS-REQ-021</a>, <a href="../../rule-sections/12-passes/02-02/#pass-req-022">PASS-REQ-022</a>, <a href="../../rules/12b-permanent-passes/#pass-req-029">PASS-REQ-029</a>, <a href="../../rule-sections/03-access/04/#access-req-019">ACCESS-REQ-019</a>, <a href="../../rule-sections/03-access/04/#access-req-020">ACCESS-REQ-020</a></p>
 <h4 id="_1">Предусловия<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h4>
 <ul>
-<li>участник имеет действующее полное освобождение от применимых сезонных обязательств;</li>
+<li>действующий участник имеет статус ООУ;</li>
 <li>у ответственного есть право изготовления бумажных пропусков.</li>
 </ul>
 <h4 id="_2">Основной сценарий<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h4>
 <ol>
-<li>В сезонном реестре освобождённый по умолчанию скрыт; ответственный включает фильтр <strong>«Освобождённые»</strong> и находит участника.</li>
+<li>В сезонном реестре ООУ по умолчанию скрыт; ответственный включает фильтр <strong>«Освобождённые»</strong> и находит участника.</li>
 <li>Система показывает, что для участника предусмотрен бессезонный, а не сезонный пропуск.</li>
-<li>Если актуального generated artifact нет, ответственный выбирает <strong>«Сгенерировать постоянный пропуск»</strong>. Система создаёт бессезонный SVG без сезонного номера и сохраняет его в persistent cache по участнику.</li>
+<li>Если актуального generated artifact нет, ответственный выбирает <strong>«Сгенерировать постоянный пропуск»</strong>. Система создаёт бессезонный SVG с отдельным утверждённым фиксированным дизайном ООУ без сезонного номера и сохраняет его в persistent cache по участнику.</li>
 <li>Если актуальный artifact уже существует, система предлагает скачать его и не требует генерации заново при смене выбранного сезона.</li>
 <li>После физического изготовления ответственный передаёт пропуск участнику и отмечает выдачу по действующему flow бессезонных пропусков.</li>
 <li>Система сохраняет дату, автора выдачи и историю состояния пропуска.</li>
 <li>При начале следующего сезона этот пропуск продолжает действовать; новый сезонный пропуск автоматически не создаётся.</li>
 </ol>
-<h4 id="_3">Результат<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h4>
-<p>Полностью освобождённый участник использует один бессезонный бумажный пропуск без ежегодного перевыпуска.</p>
+<h4 id="_3">Альтернативные сценарии<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h4>
+<h5 id="a1">A1. Попытка изменить или снять ООУ<a class="headerlink" href="#a1" title="Permanent link">&para;</a></h5>
+<p>Правление пытается заменить ООУ на ОО, ОУ или отсутствие льготы. Сервер отклоняет изменение, включая прямой API и импорт; история не переписывается. При выбытии или исключении участник переходит в <code>Former</code>, постоянный пропуск больше не даёт действующего допуска, запись о льготе сохраняется.</p>
+<h5 id="a2">A2. ОО или ОУ<a class="headerlink" href="#a2" title="Permanent link">&para;</a></h5>
+<p>Годовая льгота действует только в указанном сезоне; участник с ОО или ОУ участвует в сезонной очереди при eligibility и не получает постоянный пропуск.</p>
+<h4 id="_4">Результат<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h4>
+<p>Участник с ООУ использует один бессезонный бумажный пропуск без ежегодного перевыпуска.</p>
 <hr />
 <hr />
 
